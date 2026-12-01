@@ -157,23 +157,23 @@ const CONFIG={
  orbit:["UI","Scripts","QA","Lead"],
  marquee1:["UI design","Luau scripting","QA testing","Exploit hunting","Game balancing","Team leading"],
  marquee2:["Roblox Studio","Rojo","VS Code","GitHub","Notion","Trello","Discord"],
- about:{title:"One dev, four hats.",text:"I started on Roblox and kept following the bugs. That took me from testing into scripting, then into UI and leading teams. I know how a game is made and how it breaks."},
- stats:[{n:2,s:"+",l:"years on Roblox"},{n:6500,s:"+",l:"bugs reported"},{n:11,s:"+",l:"games tested"},{n:30,s:"+",l:"person teams led"}],
+ about:{title:"One dev, four sides.",text:"I started on Roblox a few years ago, I started by learning about games and scripting; getting my first commission after a week, I then started to explore other sides of development. The rest is history."},
+ stats:[{n:3,s:"+",l:"years on Roblox"},{n:6000,s:"+",l:"bugs reported"},{n:22,s:"+",l:"games conrtibuted to"},{n:42,s:"+",l:"person teams led"}],
  facts:[
   {f:"Luau is typed",b:"Roblox’s language, Luau, started as Lua and added type checking. I use type annotations so mistakes show up before a playtest does."},
   {f:"Reproduce it 3 times",b:"My rule before filing a bug: make it happen three times and write the exact steps. Developers fix what they can reproduce."},
-  {f:"Good UI hides",b:"If a player notices the interface, something is wrong. I design menus so people never have to think about them."}],
+  {f:"Clear layouts",b:"If a player can't immediatly know what's were in one of my pieces; it isn't great."}],
  disciplines:[
   {i:"🎨",t:"UI design",d:"Menus, HUDs and shops that read at a glance on phone, console and PC.",tags:["Layouts","Animations","Mobile first"],url:"/work/ui-design/"},
-  {i:"⌨️",t:"Scripting",d:"Clean Luau for systems that other scripters can pick up and extend.",tags:["Luau","Modules","Rojo"],url:"/work/scripting/"},
+  {i:"⌨️",t:"Scripting",d:"Clean Luau for systems that other scripters can pick up and extend.",tags:["Luau","Modules","OOP"],url:"/work/scripting/"},
   {i:"🐞",t:"QA testing",d:"Regression passes, exploit checks and clear reports with clips.",tags:["Regression","Exploits","Reports"],url:"/work/qa-testing/"},
   {i:"🧭",t:"Leading",d:"Running test teams, planning builds and keeping releases calm.",tags:["Planning","Training","Sign-off"],url:"/work/team-leading/"}],
  tools:["Roblox Studio","Rojo","VS Code","Notion","Trello","Discord","GitHub","Playtests"],
  games:[ /* title, link, visits, ccu, desc (what I did) */
-  {title:"Your Game Title",link:"https://www.roblox.com/games/0000000/",visits:"0M",ccu:"0",desc:"Replace this with what you did: for example UI, scripting, testing, or leading the team.",role:["UI","Scripting","QA"]},
-  {title:"Another Game",link:"https://www.roblox.com/games/0000000/",visits:"0M",ccu:"0",desc:"Add as many games as you like. Copy one line and edit it.",role:["QA","Leading"]}],
+  {title:"Drain The Lake",link:"https://www.roblox.com/games/138381251771774/Drain-The-Lake",visits:"147.1M+",ccu:"114.753",desc:"I was one of the main and biggest testers for this game; first with Lotus Arts ourselves, and then with DBS.",role:["QA"]},
+  {title:"WAYy more!",link:"https://www.roblox.com/games/0000000/",visits:"1B+",ccu:"74.421",desc:"I have soo many projects that I worked on. I'm too lazy to put them all here, ask me about it on discord or view the individual work a lil up.",role:["QA","Leading","UI Design","Scripting"]}],
  contact:{title:"Got a game to build?",text:"Open to UI, scripting and QA roles. Replies come fast.",
-  links:[{n:"Email",v:"contact@mopy.cc",u:"mailto:mohaimenpygerian@gmail.com"},{n:"GitHub",v:"mopy-dev",u:"https://github.com/mopy-dev"},{n:"Portfolio",v:"mopy.netlify.app",u:"https://mopy.netlify.app"},{n:"Discord",v:"mopy_ugc",u:"https://discord.com/channels/@me/1391076749760270499"}]},
+  links:[{n:"Email",v:"contact@mopy.cc",u:"mailto:contact@mopy.cc"},{n:"GitHub",v:"mopy-dev",u:"https://github.com/mopy-dev"},{n:"Portfolio",v:"mopy.netlify.app",u:"https://mopy.netlify.app"},{n:"Discord",v:"mopy_ugc",u:"https://discord.com/channels/@me/1391076749760270499"}]},
  code:"local Players = game:GetService(\"Players\")\n\n-- test it, then break it\nlocal function onJoin(player: Player)\n\tprint(player.Name .. \" joined. 0 bugs (so far)\")\nend\n\nPlayers.PlayerAdded:Connect(onJoin)"
 };
 /* ================================================================ */
