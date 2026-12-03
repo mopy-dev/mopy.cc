@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Private dashboard and API endpoints are not intended for search indexing.
+Disallow: /dash/
+Disallow: /api/
+
+Sitemap: https://mopy.cc/sitemap.xml
